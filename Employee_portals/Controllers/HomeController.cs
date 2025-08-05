@@ -4,6 +4,9 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace Employee_portals.Controllers
 {
+
+    //Hii...
+
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
