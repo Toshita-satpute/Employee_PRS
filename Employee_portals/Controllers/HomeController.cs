@@ -7,6 +7,8 @@ namespace Employee_portals.Controllers
 
     //Hii...
 
+    // BYe...
+
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
